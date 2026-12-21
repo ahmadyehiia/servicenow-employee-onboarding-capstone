@@ -91,8 +91,12 @@ screenshots; unverified outcomes are not claimed as passed.
 
 ## Rebuild Notes
 
-The configuration update set is Onboarding_Capstone_v1.
-Its exported XML will be stored in update-sets/.
+
+The exported configuration is available in
+[Onboarding_Capstone_v1.xml](update-sets/Onboarding_Capstone_v1.xml).
+
+This export has not been validated by installing it on a clean instance.
+Supporting data and any uncaptured configuration require separate setup.
 
 Update sets are not a full instance backup. Review their captured
 contents rather than assuming every project artifact is included.
